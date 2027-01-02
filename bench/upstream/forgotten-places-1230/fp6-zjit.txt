@@ -1,0 +1,16 @@
+ruby 4.1.0 (2026-12-25 revision 149c31e378) +ZJIT +PRISM [x86_64-linux]
+base d0b049e3135e607a48c359957869917320914601
+objects edit	65.996
+objects remote	65.996
+objects symbol	47.0
+objects form_with	50.996
+forms afd43d48f04ede1cbab926fa93f3c426aeebeee4
+objects edit	66.996
+objects remote	66.996
+objects symbol	48.0
+objects form_with	50.996
+base d0b049e3135e607a48c359957869917320914601
+objects edit	65.996
+objects remote	65.996
+objects symbol	47.0
+objects form_with	50.996
